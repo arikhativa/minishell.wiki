@@ -1,0 +1,6 @@
+services:
+
+web - TS
+
+DB
+
